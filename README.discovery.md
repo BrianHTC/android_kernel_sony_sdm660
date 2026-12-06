@@ -2,6 +2,8 @@
 
 This branch contains the tested Droidspaces modifications for Sony Xperia XA2 Ultra H4233 / `discovery`.
 
+See [Xperia_XA2_Ultra_Droidspaces_TaskSummary.md](Xperia_XA2_Ultra_Droidspaces_TaskSummary.md) for the detailed build, repacking, container, remote-access, and recovery notes.
+
 ## Base and build
 
 - Base: LineageOS `android_kernel_sony_sdm660`, branch `lineage-24.0`
